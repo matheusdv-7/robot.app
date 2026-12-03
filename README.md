@@ -4,6 +4,10 @@ Base do aplicativo Android de navegação e gerenciamento dos robôs WELLBOT em 
 
 O aplicativo permite localizar robôs disponíveis na nuvem, selecionar um equipamento pelo número de série (SN), solicitar navegação para points publicados pelo próprio robô e solicitar transferências de mapas entre robôs online.
 
+# Experiência
+além de ser usado pela minha equipe, aproveitei de grande oportunidade para aprender mais e desenvolver no android studio, que teve uma evolução GIGANTE no desenvolvimento de software, interface e suporte ao desenvolvedor nos ultimos anos.
+No entanto, gostei muito de trabalhar com Kothlin que por sinal, foi a primeira linguagem que eu começei a aprender lógica de programação, tendo iniciativa em JAVA, orientação a objetos e banco de dados.
+
 ## Estado atual
 
 A base Android já compila e possui uma primeira navegação funcional:
